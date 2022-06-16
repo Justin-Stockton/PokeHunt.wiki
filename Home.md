@@ -2,4 +2,14 @@
 
 - 'PokeHunt' is a place for users to create their Pokemon, discuss the Pokemon that have been created, and add upvotes and tags to Pokemon that have been created. The design was inspired by Product Hunt with a theme inspired by Pokémon. Let's see who's Pokemon is the very best!
 
-- ## [Database Schema](https://github.com/Justin-Stockton/PokeHunt/wiki/Database-Schema)
+## [Database Schema](https://github.com/Justin-Stockton/PokeHunt/wiki/Database-Schema)
+- Schema of the PostgresQL database
+
+## [Features](https://github.com/Justin-Stockton/PokeHunt/wiki/Home)
+   - List of features needed for the minimum viable product, MVP
+
+## [Front End Routes](https://github.com/Justin-Stockton/PokeHunt/wiki/Home)
+   - Routes that return an HTML page that the user can interact with
+
+## [API Documentation](https://github.com/Justin-Stockton/PokeHunt/wiki/Home)
+   - API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
