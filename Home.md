@@ -5,7 +5,7 @@
 ## [Database Schema](https://github.com/Justin-Stockton/PokeHunt/wiki/Database-Schema)
 - Schema of the PostgresQL database
 
-## [Features](https://github.com/Justin-Stockton/PokeHunt/wiki/Home)
+## [Features](https://github.com/Justin-Stockton/PokeHunt/wiki/Features)
    - List of features needed for the minimum viable product, MVP
 
 ## [Front End Routes](https://github.com/Justin-Stockton/PokeHunt/wiki/Home)
