@@ -13,3 +13,5 @@
 
 ## [API Documentation](https://github.com/Justin-Stockton/PokeHunt/wiki/Home)
    - API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
+## [State Shape](https://github.com/Justin-Stockton/PokeHunt/wiki/Shape-of-State)
+   - Example shape of state used for the project.
