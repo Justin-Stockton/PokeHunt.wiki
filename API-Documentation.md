@@ -20,4 +20,4 @@
     - This route will create a new review tied to a pokemon.
 
   - POST `/api/review/:reviewId`
-   - This route will delete a specific review.
+    - This route will delete a specific review.
