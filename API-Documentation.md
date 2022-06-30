@@ -8,9 +8,16 @@
   - PUT `/api/pokemon/:pokemonId`
     - This route will update the information of an already existing Pokemon.
 
-  - DELETE `/api/pokemon/:pokemonId`
+  - POST `/api/pokemon/:pokemonId`
     - This route will delete a Pokemon from the database.
 
 
 ##  Reviews
-  - GET `/api/reviews`
+  - GET `/api/review/:pokemonId`
+    - This route will fetch all the reviews for a pokemon.
+
+  - POST `/api/review/:pokemonId`
+    - This route will create a new review tied to a pokemon.
+
+  - POST `/api/review/:reviewId`
+   - This route will delete a specific review.
