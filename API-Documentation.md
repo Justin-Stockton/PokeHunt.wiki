@@ -36,5 +36,5 @@
   - GET `/api/users/`
     - This route will fetch all the users.
 
-  - GET `/api/users/:userId`
+  - GET `/users/:userId`
     - This route will fetch the specific user.
