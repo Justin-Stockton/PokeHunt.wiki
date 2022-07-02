@@ -21,3 +21,20 @@
 
   - POST `/api/review/:reviewId`
     - This route will delete a specific review.
+
+## Upvotes
+  - GET `/api/upvote/`
+    - This route will fetch all the upvotes.
+
+  - POST `/api/upvote/`
+    - This route will post a new upvote to the upvote table.
+
+  - POST `/api/upvote/delete`
+    - This route will delete an upvote from the upvote table.
+
+## Users
+  - GET `/api/users/`
+    - This route will fetch all the users.
+
+  - GET `/api/users/:userId`
+    - This route will fetch the specific user.
