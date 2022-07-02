@@ -8,7 +8,7 @@
 ## [Features](https://github.com/Justin-Stockton/PokeHunt/wiki/Features)
    - List of features needed for the minimum viable product, MVP
 
-## [Front End Routes](https://github.com/Justin-Stockton/PokeHunt/wiki/Home)
+## [Front End Routes](https://github.com/Justin-Stockton/PokeHunt/wiki/Frontend-Routes)
    - Routes that return an HTML page that the user can interact with
 
 ## [API Documentation](https://github.com/Justin-Stockton/PokeHunt/wiki/API-Documentation)
